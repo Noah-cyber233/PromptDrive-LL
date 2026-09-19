@@ -1,0 +1,35 @@
+{
+  "key_prompt": {
+    "illumination_conditions": {
+      "brightness": "Very low; ambient illumination is insufficient across most of the intersection.",
+      "contrast": "Strong local contrast around vehicle headlights, with low contrast in distant and shadowed regions.",
+      "sharpness": "Moderate; foreground vehicles are recognizable, while distant scene structures remain indistinct.",
+      "colorfulness": "Low; the scene is mostly neutral and dark with small red, green, and white light sources.",
+      "noisiness": "Moderate; underexposed areas contain reduced texture and visible low-light degradation."
+    },
+    "major_participants": [
+      "A large light-colored SUV enters from the left foreground.",
+      "A gray sedan moves through the center-right of the intersection.",
+      "Two light-colored passenger cars are visible on the far right."
+    ]
+  },
+  "auxiliary_prompt": {
+    "scene_type": {
+      "location": "Large nighttime urban intersection",
+      "road_condition": "Dark asphalt with localized reflective highlights",
+      "road_type": "Wide signalized intersection"
+    },
+    "challenging_factors": [
+      "Severe low ambient illumination",
+      "Localized headlight glare",
+      "Strong foreground-background exposure imbalance",
+      "Loss of distant detail in deep shadows"
+    ],
+    "secondary_participants": [
+      "Traffic signals",
+      "Overhead streetlamp",
+      "Roadside barriers",
+      "Lane markings"
+    ]
+  }
+}

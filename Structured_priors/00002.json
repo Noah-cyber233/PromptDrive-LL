@@ -1,0 +1,34 @@
+{
+  "key_prompt": {
+    "illumination_conditions": {
+      "brightness": "Low overall with strong localized illumination from the gas station, traffic signals, and vehicle headlights.",
+      "contrast": "Strong; brightly illuminated commercial areas contrast sharply with dark vehicle bodies and shadowed road regions.",
+      "sharpness": "Moderate; static structures are relatively clear, while the foreground moving vehicle shows noticeable motion blur.",
+      "colorfulness": "Moderate; red signals and illuminated commercial signs introduce visible color variation against the dark scene.",
+      "noisiness": "Low to moderate; noise is not dominant, although shadow regions contain reduced detail."
+    },
+    "major_participants": [
+      "A large dark minivan crosses the foreground and occupies most of the lower-middle image.",
+      "A dark sedan is visible on the far side of the intersection."
+    ]
+  },
+  "auxiliary_prompt": {
+    "scene_type": {
+      "location": "Urban commercial intersection",
+      "road_condition": "Dry asphalt with marked pedestrian crossings",
+      "road_type": "Multi-lane signalized intersection"
+    },
+    "challenging_factors": [
+      "Strong non-uniform illumination between the bright gas station and dark roadway",
+      "Motion blur on the foreground minivan",
+      "Localized headlight and signal glare",
+      "Dark vehicle surfaces with weak internal detail"
+    ],
+    "secondary_participants": [
+      "Pedestrian crosswalks",
+      "Traffic lights",
+      "Illuminated gas station",
+      "Streetlights and lane markings"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "key_prompt": {
+    "illumination_conditions": {
+      "brightness": "Very low; most background regions are underexposed and only vehicle lamps provide strong local illumination.",
+      "contrast": "Strong local contrast around headlights, with weak contrast in the unlit background.",
+      "sharpness": "Moderate; the central van is identifiable, but distant road structures and vehicles lose fine detail.",
+      "colorfulness": "Low; the image is dominated by dark tones with limited red, green, and white light sources.",
+      "noisiness": "Moderate; very dark regions exhibit reduced texture and low-light degradation."
+    },
+    "major_participants": [
+      "A light-colored van moves through the center-left of the intersection.",
+      "A passenger car with bright headlights enters from the far left.",
+      "A small light-colored car is visible on the far right."
+    ]
+  },
+  "auxiliary_prompt": {
+    "scene_type": {
+      "location": "Large nighttime urban intersection",
+      "road_condition": "Dark asphalt under sparse artificial lighting",
+      "road_type": "Wide signalized intersection"
+    },
+    "challenging_factors": [
+      "Severe global underexposure",
+      "Strong headlight glare",
+      "Sparse and highly non-uniform ambient lighting",
+      "Limited visibility of distant road and background details"
+    ],
+    "secondary_participants": [
+      "Traffic signals",
+      "Overhead streetlamp",
+      "Roadside barriers",
+      "Lane markings"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "key_prompt": {
+    "illumination_conditions": {
+      "brightness": "Low to moderate; the intersection is partially illuminated by traffic signals, streetlights, vehicle lamps, and the gas station.",
+      "contrast": "Strong local contrast between illuminated road markings and the dark background.",
+      "sharpness": "Moderate; background structures are readable, but the foreground scooter rider exhibits motion blur.",
+      "colorfulness": "Moderate to high; red traffic lights and bright commercial lighting create pronounced color differences.",
+      "noisiness": "Low to moderate; low-light degradation is present mainly in shadowed areas."
+    },
+    "major_participants": [
+      "A motor scooter with a rider moves across the foreground near the pedestrian crossing.",
+      "Several pedestrians stand or walk near the left roadside.",
+      "A light-colored passenger car is parked along the left curb."
+    ]
+  },
+  "auxiliary_prompt": {
+    "scene_type": {
+      "location": "Urban commercial intersection",
+      "road_condition": "Dry asphalt with multiple marked crossings",
+      "road_type": "Signalized multi-lane intersection"
+    },
+    "challenging_factors": [
+      "Motion blur on the foreground scooter and rider",
+      "Strong localized red traffic-signal glare",
+      "Large illumination difference between the bright gas station and dark background",
+      "Mixed artificial lighting from multiple sources"
+    ],
+    "secondary_participants": [
+      "Pedestrian crosswalks",
+      "Traffic lights",
+      "Illuminated gas station",
+      "Streetlights",
+      "Lane and turning markings"
+    ]
+  }
+}

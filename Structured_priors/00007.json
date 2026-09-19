@@ -1,0 +1,35 @@
+{
+  "key_prompt": {
+    "illumination_conditions": {
+      "brightness": "Very low; the roadway and background remain largely dark except for vehicle lamps and a streetlight.",
+      "contrast": "Strong locally around headlights and signal lamps, but weak across the underexposed background.",
+      "sharpness": "Moderate; vehicle contours are visible, while distant structures and road details are poorly defined.",
+      "colorfulness": "Low; most of the scene is dark with small red, white, and yellow light regions.",
+      "noisiness": "Moderate; shadow areas show limited detail and low-light degradation."
+    },
+    "major_participants": [
+      "A dark sedan moves across the center-left of the intersection.",
+      "A yellow passenger car is visible in the middle-right background.",
+      "A vehicle with bright headlights approaches from the right side."
+    ]
+  },
+  "auxiliary_prompt": {
+    "scene_type": {
+      "location": "Large nighttime urban intersection",
+      "road_condition": "Dark asphalt with sparse reflective highlights",
+      "road_type": "Wide signalized intersection"
+    },
+    "challenging_factors": [
+      "Severe underexposure",
+      "Strong headlight glare",
+      "Deep shadows and weak background visibility",
+      "Large spatial variation in illumination"
+    ],
+    "secondary_participants": [
+      "Traffic lights",
+      "Overhead streetlamp",
+      "Roadside barriers",
+      "Lane markings"
+    ]
+  }
+}

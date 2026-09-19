@@ -1,0 +1,32 @@
+{
+  "key_prompt": {
+    "illumination_conditions": {
+      "brightness": "Extremely low; most of the scene is underexposed and only the vehicle lamps and their reflections are clearly visible.",
+      "contrast": "Strong local contrast around the taillights and wet-road reflections, but weak contrast in the surrounding dark regions.",
+      "sharpness": "Moderate; the vehicle outline is identifiable, while background structures and shadow details are poorly defined.",
+      "colorfulness": "Low; the scene is dominated by dark tones with concentrated red taillight and reflection colors.",
+      "noisiness": "Moderate; dark regions contain limited visible detail and noticeable low-light degradation."
+    },
+    "major_participants": [
+      "A dark passenger car is traveling away from the camera near the center-right of the scene.",
+      "A pedestrian holding an umbrella is visible near the right roadside beside the vehicle."
+    ]
+  },
+  "auxiliary_prompt": {
+    "scene_type": {
+      "location": "Urban roadside or narrow access road",
+      "road_condition": "Wet pavement with strong specular reflections",
+      "road_type": "Narrow nighttime urban road"
+    },
+    "challenging_factors": [
+      "Severe underexposure across most of the image",
+      "Strong red taillight glare and reflections on the wet pavement",
+      "Deep shadows that obscure roadside and background details",
+      "Uneven illumination concentrated around the vehicle"
+    ],
+    "secondary_participants": [
+      "Roadside curb and barrier structures",
+      "Dim building or wall structures in the background"
+    ]
+  }
+}

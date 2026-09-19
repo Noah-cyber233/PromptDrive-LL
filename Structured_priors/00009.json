@@ -1,0 +1,34 @@
+{
+  "key_prompt": {
+    "illumination_conditions": {
+      "brightness": "Very low; visibility relies mainly on headlights, taillights, and the overhead streetlamp.",
+      "contrast": "Strong around the near vehicle headlights but weak in the dark background.",
+      "sharpness": "Moderate; the nearby sedan is relatively clear, while distant vehicles and structures have limited definition.",
+      "colorfulness": "Low; dark neutral tones dominate with small red and white light regions.",
+      "noisiness": "Moderate; shadowed regions contain limited detail and low-light degradation."
+    },
+    "major_participants": [
+      "A silver passenger car passes through the right foreground of the intersection.",
+      "Two smaller vehicles travel through the left side of the scene."
+    ]
+  },
+  "auxiliary_prompt": {
+    "scene_type": {
+      "location": "Large nighttime urban intersection",
+      "road_condition": "Dark asphalt with localized light reflections",
+      "road_type": "Wide signalized intersection"
+    },
+    "challenging_factors": [
+      "Severe underexposure",
+      "Strong localized headlight glare",
+      "Poor visibility of distant traffic participants",
+      "Highly uneven illumination across the scene"
+    ],
+    "secondary_participants": [
+      "Traffic lights",
+      "Overhead streetlamp",
+      "Median or roadside barrier structures",
+      "Lane markings"
+    ]
+  }
+}

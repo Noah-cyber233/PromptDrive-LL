@@ -1,0 +1,35 @@
+{
+  "key_prompt": {
+    "illumination_conditions": {
+      "brightness": "Low to moderate; the roadway is dim while storefronts and vehicle lamps provide localized illumination.",
+      "contrast": "Moderate to strong; the dark moving sedan is separated from the brighter roadside and lane markings.",
+      "sharpness": "Moderate; static road structures are clear, while the moving sedan has slight motion blur.",
+      "colorfulness": "Moderate; vehicle lamps and commercial lighting add limited but distinct color variation.",
+      "noisiness": "Low to moderate; no severe noise is visible, though shadow regions contain limited detail."
+    },
+    "major_participants": [
+      "A dark sedan moves across the left foreground of the roadway.",
+      "Several pedestrians are visible along the far sidewalk near the illuminated storefronts."
+    ]
+  },
+  "auxiliary_prompt": {
+    "scene_type": {
+      "location": "Urban roadside commercial area",
+      "road_condition": "Dry asphalt with clear lane markings",
+      "road_type": "Multi-lane urban road"
+    },
+    "challenging_factors": [
+      "Mixed illumination from storefronts, streetlights, and vehicle lamps",
+      "Slight motion blur on the moving car",
+      "Deep shadows in the left and upper background",
+      "Localized glare from bright roadside lights"
+    ],
+    "secondary_participants": [
+      "Bicycle-lane road marking",
+      "Sidewalk and roadside bollards",
+      "Commercial storefronts",
+      "Parked bicycles or scooters",
+      "Road signs and lane markings"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "key_prompt": {
+    "illumination_conditions": {
+      "brightness": "Very low; most of the intersection and background are strongly underexposed.",
+      "contrast": "Strong local contrast around headlights and the overhead streetlamp, but weak visibility in unlit regions.",
+      "sharpness": "Moderate; nearby vehicles are identifiable, while distant road and background structures lack clear edge detail.",
+      "colorfulness": "Low; the image is dominated by dark neutral tones with small red, white, and yellow light sources.",
+      "noisiness": "Moderate; very dark areas contain limited texture and visible low-light degradation."
+    },
+    "major_participants": [
+      "Several passenger cars move through the intersection, including a dark SUV near the center-right and light-colored sedans on the left.",
+      "A yellow passenger car is visible on the far right side of the intersection."
+    ]
+  },
+  "auxiliary_prompt": {
+    "scene_type": {
+      "location": "Large nighttime urban intersection",
+      "road_condition": "Dark asphalt with mild reflective highlights",
+      "road_type": "Wide signalized intersection"
+    },
+    "challenging_factors": [
+      "Severe global underexposure",
+      "Strong headlight glare against a dark background",
+      "Highly non-uniform illumination from sparse street lighting",
+      "Poor visibility of distant road boundaries and roadside details"
+    ],
+    "secondary_participants": [
+      "Traffic signals",
+      "Overhead streetlamp",
+      "Roadside barriers or construction fencing",
+      "Lane markings"
+    ]
+  }
+}
