@@ -69,4 +69,4 @@ if __name__ == '__main__':
     print(f"Infering {config.data_dir}")
     for image_path in tqdm.tqdm(glob.glob(os.path.join(config.data_dir, config.pattern))):
         with torch.no_grad():
-            test(image_path, )
+            test(image_path, ) ##insert
