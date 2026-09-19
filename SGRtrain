@@ -353,4 +353,4 @@ if __name__ == "__main__":
     if not os.path.exists(config.snapshots_folder):
         os.mkdir(config.snapshots_folder)
 
-    train(config)
+    train(config) ##insert
